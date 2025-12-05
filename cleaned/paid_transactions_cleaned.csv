@@ -1,0 +1,15 @@
+transaction_id,transaction_status,transaction_at,transaction_location,timezone_transaction,transaction_type
+1d1eb8a9e864a1cccb2d850398461807,Paid,2024-05-02 11:49:01.497000+07:00,Arteri Pondok Indah,Asia/Jakarta,New
+8623f36f36e709fbefe43defcac59583,Paid,2024-05-02 14:53:43.179000+07:00,Arteri Pondok Indah,Asia/Jakarta,New
+93d48d85048e102d32d02df43138d283,Paid,2024-05-20 11:23:09.444000+07:00,Arteri Pondok Indah,Asia/Jakarta,New
+07f21743663aacb7d212c286d47a14de,Paid,2024-05-02 21:06:39.196000+07:00,Benhil,Asia/Jakarta,New
+bd02c54aeca60d0e82f784be0ad4c84d,Paid,2024-05-03 09:00:59.409000+07:00,Benhil,Asia/Jakarta,New
+e42431bb123d41cbedc3e796cbdcd985,Paid,2024-05-01 13:07:30.374000+08:00,Sunset Road,Asia/Makassar,New
+f192fca27d438c053db425fade152d66,Paid,2024-05-13 17:23:46.166000+07:00,Adityawarman,Asia/Jakarta,New
+e05121ea99fed4f4c5224a4667bb3dad,Paid,2024-05-14 13:17:03.250000+07:00,Adityawarman,Asia/Jakarta,New
+c8d6bb873db3478e39a43260a0bbac1a,Paid,2024-05-16 11:52:46.484000+07:00,Adityawarman,Asia/Jakarta,New
+0ad3f929bef2f8177db401bba99a6692,Paid,2024-05-21 16:47:11.535000+07:00,Adityawarman,Asia/Jakarta,New
+62afd56341d234457415c97c9c866aa9,Paid,2024-05-02 11:19:27.651000+07:00,Mampang,Asia/Jakarta,New
+09b9ee18ba1969f7ce8d23546ae09555,Paid,2024-05-02 20:46:38.971000+07:00,Greenville,Asia/Jakarta,New
+91263eaf2af17ac140c6fc23a68882d3,Paid,2024-05-02 21:10:16.550000+07:00,Greenville,Asia/Jakarta,New
+d3d0530307725b26e4bac8d6ec2072d8,Paid,2024-05-02 21:59:57.601000+07:00,Greenville,Asia/Jakarta,Rejoin
